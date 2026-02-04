@@ -1,0 +1,251 @@
+@import url("https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap");
+
+/* Global */
+html {
+  box-sizing: border-box;
+}
+
+*,
+*:before,
+*:after {
+  box-sizing: inherit;
+}
+
+* {
+  font-family: "Cairo", sans-serif;
+}
+
+.mt-6 {
+  margin-top: 60px;
+}
+.myicon {
+  color: royalblue;
+  font-size: 30px;
+}
+
+.btn-primary {
+  background-color: royalblue;
+  transition: all 0.66s;
+}
+
+.btn-primary:hover {
+  background-color: crimson;
+  border-radius: 15px;
+  scale: 1.1;
+}
+
+.btn-danger {
+  background-color: crimson !important;
+  transition: all 0.6s;
+}
+.btn-danger:hover {
+  background-color: rgba(44, 42, 43, 0.861) !important;
+    border-radius: 15px;
+  scale: 1.1;
+}
+
+.text-header {
+  color: crimson !important;
+}
+
+.blue {
+  color: royalblue !important;
+}
+  
+.bluecrimsom {
+  color: royalblue;
+  transition: all 0.56s;
+}
+
+.bluecrimsom:hover {
+  color: crimson;
+  border-radius: 15px;
+  scale: 1.1;
+}
+
+.border-crimsom {
+  border: 3px solid crimson;
+}
+/* NAV */
+.navbar {
+  background-color: royalblue !important;
+}
+
+.carousel-item img {
+  height: 100vh;
+}
+
+.carousel-caption {
+  background-color: royalblue;
+  opacity: 0.6;
+  border-radius: 22px;
+  bottom: 7.25rem;
+  transition: all 0.5s;
+}
+
+.carousel-caption:hover {
+  background-color: rgba(87, 124, 236, 0.8);
+}
+
+.btn-cursor-caption {
+  border: 1px solid rgb(0, 0, 0);
+  border-radius: 5px;
+  background-color: rgb(0, 0, 0);
+  padding: 5px 10px;
+  color: rgb(255, 255, 255);
+  transition: all 0.3s;
+}
+
+.btn-cursor-caption:hover {
+  border: 1px solid rgb(223, 84, 84);
+  border-radius: 5px;
+  background-color: rgb(223, 84, 84);
+  padding: 5px 10px;
+  color: white;
+}
+
+.btn-dark:hover {
+  transition: all 0.66s;
+  border: 1px solid rgb(223, 84, 84);
+  border-radius: 5px;
+  background-color: rgb(223, 84, 84);
+  padding: 5px 10px;
+  color: white;
+}
+
+.carousel-caption p {
+  font-size: 21px;
+}
+.carousel-indicators button {
+  width: 30px !important;
+  height: 30px !important;
+  border: 1px solid royalblue !important;
+  background-color: royalblue !important;
+  border-radius: 50%;
+  transition: all 0.3s;
+}
+
+.carousel-indicators button:hover {
+  border: 1px solid rgb(215, 54, 54) !important;
+  background-color: rgb(215, 54, 54) !important;
+}
+
+/* Offcanvas */
+.offcanvas-img {
+  width: 300px !important;
+  height: 250px !important;
+  margin: 0 auto !important;
+  border-radius: 12px;
+}
+
+.offcanvas-img:hover {
+  transform: skew(-5deg);
+  transition: ease all 0.99s;
+}
+
+/* .offcanvas-card .price{
+color: royalblue;
+font-size: 21px;
+font-weight: bold;
+} */
+
+.price {
+  color: royalblue;
+  font-size: 21px;
+  font-weight: bold;
+}
+
+
+.price-sm {
+  color: royalblue;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+/* Products */
+.text-header {
+  /* padding-bottom: 10px; */
+  border-bottom: 5px solid crimson;
+  padding-bottom: 10px;
+  padding-inline: 8px;
+  margin-bottom: 25px;
+}
+
+.card {
+  margin-bottom: 30px !important;
+  overflow: hidden;
+}
+
+.card img {
+  width: 100%;
+  height: 260px;
+  transition: all 0.6s;
+}
+
+.card img:hover {
+  scale: 1.1;
+}
+
+.card .card-img-top,
+.offcanvas-card img {
+  cursor: pointer !important;
+}
+
+
+/* Modal */
+.modal1-img {
+  height: 230px !important  ;
+}
+
+/* Contact */
+.contact {
+  height: 60vh;
+  background-image: url("../images/11.avif");
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center;
+}
+
+.my-from-btn { 
+  border-radius: 25px 0 0 25px !important;
+}
+
+.my-from-input { 
+  border-radius:0 25px 25px 0 !important;
+}
+
+/* high-sales */
+.high-sales-img{
+
+  width: 100px;
+  height: 100px;
+}
+
+.high-sales-section .high-sales-col{
+    display: flex;
+  flex-wrap: wrap;
+  /* justify-content: space-evenly; */
+  /* width: 100px !important; */
+  /* border: 3px solid red; */
+}
+
+#high-sales img:hover{
+transform: rotate(5deg) scale(1.1);
+
+transition: ease all 0.8s ;}
+
+
+/* Contract */
+.contract {
+  background-color: #EFEFEF;
+} 
+
+.accordion-button {
+  display: inline-block;
+    text-align: center !important;
+    background-color: rgba(65, 105, 225, 0.856) !important;
+    color: #ffffff !important;
+  }
+
+  /* services */
+

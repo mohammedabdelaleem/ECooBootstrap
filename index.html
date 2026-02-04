@@ -1,0 +1,641 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ecommerece.Bootstrap</title>
+  <link rel="shortcut icon" href="/images/logo.png" type="image/x-icon">
+  <link rel="stylesheet" href="styles/bootstrap.min.css" />
+  <script defer src="scripts/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body dir="rtl">
+
+  <!-- Nav -->
+  <nav class="navbar navbar-expand-lg navbar navbar-dark bg-dark fixed-top " data-bs-theme="dark">
+    <div class="container">
+
+      <a class="navbar-brand rounded-4" href="#high-sales">
+        <img src="/images/logo.png" class="rounded-4 object-fit-cover" style="height:50px;width:50px;"> </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0 mx-auto">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">الرئيسية</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">من نحن</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link  dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              الصفحات
+            </a>
+            <ul class="dropdown-menu bg-dark text-light text-center" aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-item bg-dark text-light" href="#">الاخبار </a></li>
+              <li><a class="dropdown-item bg-dark text-light" href="#">أخر المنتجات</a></li>
+              <li>
+                <hr class="dropdown-divider">
+              </li>
+              <li><a class="dropdown-item bg-dark text-light" href="#">تسجيل الدخول</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">الاصناف</a>
+          </li>
+        </ul>
+      </div>
+
+
+      <!-- Offcanvas button -->
+      <a data-bs-toggle="offcanvas" href="#offcanvasExample" role="button" aria-controls="offcanvasExample">
+        <div class="text-light">
+          <i class="fa-solid fa-cart-shopping"></i>
+          السلة
+        </div>
+      </a>
+
+
+
+    </div>
+  </nav>
+
+  <!-- Cursor -->
+  <div id="carouselExampleCaptions" class="carousel slide " data-bs-ride="carousel">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+        aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+        aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+        aria-label="Slide 3"></button>
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="3"
+        aria-label="Slide 4"></button>
+
+    </div>
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="images/Sliders/1.avif" class="d-block w-100" alt="...">
+        <div class="carousel-caption d-none d-md-block ">
+          <h2>رفاهيتك تهمنا </h2>
+          <p>أفضل موقع للتسوق بعملتك المحلية</p>
+          <button class="btn-cursor-caption">تسوق الان</button>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="images/Sliders/2.avif" class="d-block w-100" alt="...">
+        <div class="carousel-caption d-none d-md-block">
+          <h2>الجودة تهمنا</h2>
+          <p>كل ما تريده واكثر سيصلك حتي باب المنزل</p>
+          <button class="btn-cursor-caption">تسوق الان</button>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="images/Sliders/3.avif" class="d-block w-100" alt="...">
+        <div class="carousel-caption d-none d-md-block">
+          <h2>راحتك غايتنا </h2>
+          <p>عروض ترويجية يوميه تجعلك لا تتردد في الشراء</p>
+          <button class="btn-cursor-caption">تسوق الان</button>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="images/Sliders/4.avif" class="d-block w-100" alt="...">
+        <div class="carousel-caption d-none d-md-block">
+          <h2>وقتك يهمنا</h2>
+          <p>أسرع ديلفري محلي</p>
+          <button class="btn-cursor-caption">تسوق الان</button>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+      <i class="fa-solid fa-angles-left myicon"></i>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+      <i class="fa-solid fa-angles-right myicon"></i>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+
+
+  <section id="products" class="text-center mt-5">
+
+    <div class="d-flex justify-content-center">
+      <h2 class="text-header pb-2 blue">المنتجات</h2>
+    </div>
+
+    <div>
+      <button class="btn btn-primary m-2">الكل</button>
+      <button class="btn btn-primary m-2">الاكثر مبيعا</button>
+      <button class="btn btn-primary m-2">السمات </button>
+      <button class="btn btn-primary m-2">الاحدث</button>
+      <button class="btn btn-primary m-2">الخصومات</button>
+    </div>
+
+    <!-- cards -->
+    <div class=" d-flex justify-content-evenly flex-wrap gap-2 m-5">
+
+      <div class="card " style="width: 18rem; ">
+        <img src="/images/5.avif" class="card-img-top" alt="..." data-bs-toggle="modal" data-bs-target="#exampleModal">
+        <div class="card-body">
+          <div class="d-flex justify-content-center m-3 bluecrimsom ">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <p class="card-title">تيشرت قطن</p>
+          <p class="card-text price">$ 55 </p>
+        </div>
+      </div>
+
+
+
+
+
+
+      <div class="card" style="width: 18rem;">
+        <img src="/images/6.avif" class="card-img-top" alt="..." data-bs-toggle="modal" data-bs-target="#exampleModal">
+        <div class="card-body">
+          <div class="d-flex justify-content-center m-3 bluecrimsom ">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <p class="card-title">تيشرت قطن 2</p>
+          <p class="card-text price">$ 78 </p>
+        </div>
+      </div>
+
+      <div class="card" style="width: 18rem;">
+        <img src="/images/1.avif" class="card-img-top" alt="..." data-bs-toggle="modal" data-bs-target="#exampleModal">
+        <div class="card-body">
+          <div class="d-flex justify-content-center m-3 bluecrimsom ">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <p class="card-title">تيشرت قطن 3 </p>
+          <p class="card-text price">$ 8 </p>
+        </div>
+      </div>
+
+      <div class="card" style="width: 18rem;">
+        <img src="/images/2.avif" class="card-img-top" alt="...">
+        <div class="card-body">
+          <div class="d-flex justify-content-center m-3 bluecrimsom ">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <p class="card-title">تيشرت قطن 4</p>
+          <p class="card-text price">$ 45 </p>
+        </div>
+      </div>
+
+
+      <div class="card" style="width: 18rem;">
+        <img src="/images/3.avif" class="card-img-top" alt="..." data-bs-toggle="modal" data-bs-target="#exampleModal">
+        <div class="card-body">
+          <div class="d-flex justify-content-center m-3 bluecrimsom ">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <p class="card-title">تيشرت قطن 5</p>
+          <p class="card-text price">$ 995 </p>
+        </div>
+      </div>
+      <div class="card" style="width: 18rem;">
+        <img src="/images/4.avif" class="card-img-top" alt="..." data-bs-toggle="modal" data-bs-target="#exampleModal">
+        <div class="card-body">
+          <div class="d-flex justify-content-center m-3 bluecrimsom ">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <p class="card-title">تيشرت قطن 6</p>
+          <p class="card-text price">$ 505 </p>
+        </div>
+      </div>
+      <div class="card" style="width: 18rem;">
+        <img src="/images/7.avif" class="card-img-top" alt="..." data-bs-toggle="modal" data-bs-target="#exampleModal">
+        <div class="card-body">
+          <div class="d-flex justify-content-center m-3 bluecrimsom ">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <p class="card-title">تيشرت قطن 7</p>
+          <p class="card-text price">$ 75 </p>
+        </div>
+      </div>
+      <div class="card" style="width: 18rem;">
+        <img src="/images/8.avif" class="card-img-top" alt="..." data-bs-toggle="modal" data-bs-target="#exampleModal">
+        <div class="card-body">
+          <div class="d-flex justify-content-center m-3 bluecrimsom ">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <p class="card-title">تيشرت قطن 8</p>
+          <p class="card-text price">$ 59 </p>
+        </div>
+      </div>
+
+
+    </div>
+  </section>
+
+
+  <!-- Contact Us -->
+  <section class="w-100 contact  mb-5 pt-4 text-center   ">
+
+    <div class="mx-auto w-75 d-flex justify-content-center align-items-center flex-column flex-wrap   ">
+
+      <h2 class="d-inline-block text-header pb-2 blue">تواصل معنا </h2>
+
+
+      <div class="w-75 mb-5 blue text-capitalize">
+        <b class="d-block ">يسعدنا تواصلكم معنا في أي وقت.</b>
+        إذا كانت لديكم أي استفسارات، اقتراحات، أو تحتاجون إلى مزيد من المعلومات حول خدماتنا، لا تترددوا في التواصل معنا
+        عبر النموذج المخصص أو من خلال بيانات الاتصال الموضحة. فريقنا جاهز للرد عليكم في أقرب وقت وتقديم الدعم اللازم بكل
+        اهتمام واحترافية.
+      </div>
+
+      <form class="w-75 input-group mb-3 ">
+        <input class="form-control my-from-input" type="email" name="email" id="email" required
+          placeholder="البريد الالكتروني ..">
+        <button type="submit" class="btn btn-primary my-from-btn"> اشترك معنا</button>
+      </form>
+
+    </div>
+  </section>
+
+
+  <!-- Form  -->
+
+  <section>
+<div class="container border py-5 rounded">
+  
+      <div class="text-center">
+        <h2 class="text-header d-inline-block blue">طلبية خاصة</h2> 
+        
+      </div>
+      <form action="" class="p-5">
+        <div class="row mt-5">
+          <div class="col">
+            <label for="name" class="form-label">الاسم</label>
+            <input type="text" name="" id="name" required class="form-control">
+          </div>
+            <div class="col">
+            <label for="msg-email" class="form-label">البريد الالكتروني</label>
+            <input type="email" name="" id="msg-email" required  class="form-control">
+          </div>
+        </div>
+
+          <div class="row mt-4">
+          <div class="col">
+            <label for="phone" class="form-label">رقم الهاتف</label>
+            <input type="text" name="" id="phone" required  class="form-control">
+          </div>
+            <div class="col">
+            <label for="msg" class="form-label">عنوان الرسالة</label>
+            <input type="email" name="" id="msg" required  class="form-control">
+          </div>
+        </div>
+
+          <div class="row mt-4">
+          <div class="col">
+            <label for="msg-title" class="form-label">تفاصيل الرسالة</label>
+          <textarea name="" id="msg-title"  required class="form-control p-3"></textarea>
+          </div>
+        
+        </div>
+<div class=" text-center ">
+  
+          <button type="submit" class="btn btn-primary text-center px-4 py-1 mt-5 ">ارسال </button>
+</div>
+      </form>
+</div>
+  </section>
+
+
+<!-- Most Sales Products -->
+
+<section id="high-sales" class="mt-6  mb-5 container  high-sales-section">
+
+  <div class="text-center">
+    <h2 class="text-header d-inline-block blue">المنتجات الاكثر طلبا </h2>
+  </div>
+<div class="row">
+  <!-- handle design on small monitors -->
+    <div class="col-md-4 col-sm-12">الاكثر تقييما </div>
+        <div class="col-md-4 col-sm-12">الاكثر مبيعا </div>
+        <div class="col-md-4 col-sm-12">العروض</div>
+      </div>
+</div>
+<div class="row" id="productsRow"></div>
+
+</section>
+
+<hr class="my-5 border border-2 border-dark">
+<section  class="pt-5 mb-5 container">
+
+<div class="contract py-2">
+  <div class="text-center my-5 ">
+    <button class="btn btn-danger" data-bs-toggle="collapse" data-bs-target="#collapseExample" >سياسة الخدمة</button>
+    <button class="btn btn-dark w-25">
+      السلة
+        <i class="fa-solid fa-cart-shopping"></i>
+    </button>
+  </div>
+  
+  
+  <div class="collapse text-center container" id="collapseExample">
+    <div class="card card-body text-center">
+  <h5 class="text-danger">سياسة ارجاع المنتجات</h5> 
+  
+  <div class="accordion" id="accordionPanelsStayOpenExample">
+    <div class="accordion-item text-center">
+      <h2 class="accordion-header" id="panelsStayOpen-headingOne">
+        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapseOne" aria-expanded="true" aria-controls="panelsStayOpen-collapseOne">
+          مدة الاسترجاع
+        </button>
+      </h2>
+      <div id="panelsStayOpen-collapseOne" class="accordion-collapse collapse show" aria-labelledby="panelsStayOpen-headingOne">
+        <div class="accordion-body">
+  يمكنكم طلب استرجاع المنتج خلال مدة أقصاها <strong>14 يومًا</strong> من تاريخ استلام الطلب.  
+  يشترط أن يكون المنتج بحالته الأصلية دون استخدام أو تلف، مع إرفاق فاتورة الشراء الأصلية لضمان سرعة معالجة طلب الاسترجاع.
+</div>
+      </div>
+    </div>
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="panelsStayOpen-headingTwo">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapseTwo" aria-expanded="false" aria-controls="panelsStayOpen-collapseTwo">
+          سياسة الاحتفاظ بالعلبة
+        </button>
+      </h2>
+      <div id="panelsStayOpen-collapseTwo" class="accordion-collapse collapse" aria-labelledby="panelsStayOpen-headingTwo">
+      <div class="accordion-body">
+  يشترط لإتمام عملية الاسترجاع الاحتفاظ <strong>بالعلبة الأصلية للمنتج</strong> وكافة الملحقات المرفقة به.  
+  في حال فقدان العلبة أو تعرضها للتلف، قد يتم رفض طلب الاسترجاع أو خصم نسبة من قيمة المنتج حسب حالته.
+</div>
+
+
+      </div>
+    </div>
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="panelsStayOpen-headingThree">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapseThree" aria-expanded="false" aria-controls="panelsStayOpen-collapseThree">
+          سياسة تقييم المنتجات
+        </button>
+      </h2>
+      <div id="panelsStayOpen-collapseThree" class="accordion-collapse collapse" aria-labelledby="panelsStayOpen-headingThree">
+        <div class="accordion-body">
+  نرحب بمشاركتكم لتجربتكم عبر <strong>تقييم المنتجات</strong> بعد الشراء.  
+  يجب أن تكون التقييمات صادقة وتعكس تجربة فعلية مع المنتج، ويُمنع استخدام أي ألفاظ غير لائقة أو محتوى مضلل.  
+  نحتفظ بالحق في مراجعة أو حذف أي تقييم مخالف لسياسة الموقع.
+</div>
+
+      </div>
+    </div>
+  </div>
+  
+  
+    </div>
+  </div>
+  
+</div>
+</section>
+
+
+
+
+<section id="services">
+  <div class="container">
+
+    <div class="text-center mb-4">
+      <h2 class="text-header d-inline-block blue">خدماتنا</h2>
+    </div>
+
+    <div class="row text-center align-items-center justify-content-center mb-5">
+      <div class="col-md-4 col-sm-12">
+        <iframe src="https://lottie.host/embed/a7eb5666-e7dd-406a-9417-791e94de74b5/Lqc4TFeKQS.lottie"
+                style="width:100%;height:300px;"></iframe>
+      </div>
+
+      <div class="col-md-4 col-sm-12">
+        <h5 class="blue">تسوق عن طريق الموبايل</h5>
+        <p>
+          وفرنا لك تجربة تسوق سهلة وسريعة عبر الهاتف المحمول، لتتمكن من تصفح المنتجات
+          وإتمام الطلب في أي وقت ومن أي مكان بكل سلاسة.
+        </p>
+      </div>
+    </div>
+
+    <!-- Row 2 -->
+    <div class="row text-center align-items-center justify-content-center mb-5" dir="ltr">
+      <div class="col-md-4 col-sm-12">
+        <iframe src="https://lottie.host/embed/426fa977-c036-448e-8731-624e37c48ca4/SGlE0RUyD5.lottie" style="width:100%;height:300px;"></iframe>  
+      </div>
+
+      <div class="col-md-4 col-sm-12">
+        <h5 class="blue">توصيل سريع وآمن</h5>
+        <p>
+          نحرص على توصيل طلباتك في أسرع وقت ممكن مع ضمان سلامة المنتجات
+          حتى تصل إليك بحالة ممتازة.
+        </p>
+      </div>
+    </div>
+
+    <!-- Row 3 -->
+    <div class="row text-center align-items-center justify-content-center mb-5" dir="rtl">
+      <div class="col-md-4 col-sm-12">
+        <iframe src="https://lottie.host/embed/f6092030-9f2b-417d-b497-37f2f1412826/luMO5l1Hnv.lottie" style="width:100%;height:300px;"></iframe>
+      </div>
+
+      <div class="col-md-4 col-sm-12">
+        <h5 class="blue">طرق دفع متعددة</h5>
+        <p>
+          نوفر عدة وسائل دفع آمنة لتناسب احتياجاتك، سواء الدفع عند الاستلام
+          أو الدفع الإلكتروني بكل ثقة.
+        </p>
+      </div>
+    </div>
+
+    <!-- Row 4 -->
+    <div class="row text-center align-items-center justify-content-center mb-5" dir="ltr">
+      <div class="col-md-4 col-sm-12">
+        <iframe src="https://lottie.host/embed/2a1816c7-951d-431d-9aa4-27484cc76301/wauH5wpWON.lottie" style="width:100%;height:300px;"></iframe>
+      </div>
+
+      <div class="col-md-4 col-sm-12">
+        <h5 class="blue">خدمة عملاء مميزة</h5>
+        <p>
+          فريق دعم فني جاهز للرد على جميع استفساراتك ومساعدتك
+          في حل أي مشكلة بسرعة واحترافية.
+        </p>
+      </div>
+    </div>
+
+  
+
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+  <!-- Offcanvas -->
+  <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasExample" aria-labelledby="offcanvasExampleLabel">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title" id="offcanvasExampleLabel">الطلبيات</h5>
+      <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body text-center">
+      <div class="offcanvas-card text-center">
+        <img  src="/images/1.avif" class="img-thumbnail offcanvas-img" alt="" data-bs-toggle="modal" data-bs-target="#exampleModal">
+        <h5 class="mt-2">لونو تيشرت</h5>
+        <span class="price">60$</span>
+      </div>
+      <hr>
+      <div class="offcanvas-card text-center">
+        <img src="/images/2.avif" class="img-thumbnail offcanvas-img" alt="" data-bs-toggle="modal" data-bs-target="#exampleModal"  >
+        <h5 class="mt-2">موسو تيشرت</h5>
+        <span class="price">12$</span>
+      </div>
+      <hr>
+      <div class="offcanvas-card text-center">
+        <img src="/images/3.avif" class="img-thumbnail offcanvas-img" alt="" data-bs-toggle="modal" data-bs-target="#exampleModal">
+        <h5 class="mt-2">ميجو تيشرت</h5>
+        <span class="price">50$</span>
+      </div>
+      <hr>
+      <div class="offcanvas-card text-center">
+        <img src="/images/4.avif" class="img-thumbnail offcanvas-img" alt="" data-bs-toggle="modal" data-bs-target="#exampleModal">
+        <h5 class="mt-2">شيكوو تيشرت</h5>
+        <span class="price">680$</span>
+      </div>
+      <hr>
+      <h3 class="my-3">الاجمالي : 1000$</h3>
+      <button class="btn-cursor-caption">أكمال الشراء</button>
+    </div>
+  </div>
+
+  <!-- Modal -->
+  <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header d-flex justify-content-between px-2 w-100">
+          <h5 class="modal-title" id="exampleModalLabel">تفاصيل المنتج</h5>
+          <button type="button" class="btn-close m-0" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+
+          <div class="row">
+            <div class="col">
+
+              <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img src="images/14.avif" class="d-block w-100 modal1-img" alt="...">
+                  </div>
+                  <div class="carousel-item">
+                    <img src="images/4.avif" class="d-block w-100 modal1-img" alt="...">
+                  </div>
+                  <div class="carousel-item">
+                    <img src="images/17.avif" class="d-block w-100 modal1-img" alt="...">
+                  </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls"
+                  data-bs-slide="prev">
+                  <i class="fa-solid fa-angles-left myicon"></i>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls"
+                  data-bs-slide="next">
+                  <i class="fa-solid fa-angles-right myicon"></i>
+                  <span class="visually-hidden">Next</span>
+                </button>
+              </div>
+
+            </div>
+
+            <div class="col" style=" padding-top: 26px;">
+              <h5>تيشرت بيسك</h5>
+              <p>تيشرت قطن متوفر بثلاثة الوان الابيض والاخضر والاحمر</p>
+              <p>السعر: <span class="price">55 $</span></p>
+              <button class="btn btn-primary"> اضف الي السلة
+                <i class="fa-solid fa-cart-shopping"></i>
+              </button>
+            </div>
+          </div>
+
+
+
+
+
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-dark" data-bs-dismiss="modal">اغلاق</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+<script>
+
+  const container = document.getElementById("productsRow");
+
+  for (let i = 1; i <= 20; i++) {
+    container.innerHTML += `
+      <div class="col-md-4 col-sm-12 high-sales-col mb-3">
+        <img class="high-sales-img img-thumbnail"
+             src="/images/${i}.avif"
+             alt="product ${i}"
+             data-bs-toggle="modal"
+             data-bs-target="#exampleModal">
+
+        <div class="pt-4 pe-2">
+          <p class="p-0 m-0"> X${i+6} بدلة رجالي</p>
+          <p class="price-sm p-0 m-0">55$</p>
+        </div>
+      </div>
+    `;
+  }
+</script>
+
+
+</html>
